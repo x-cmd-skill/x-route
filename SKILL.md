@@ -4,15 +4,15 @@ description: |
   Route table viewer with multiple output formats.
   Display network routing table in CSV, TSV, or raw format.
   
-  **Requires x-cmd**: Use x-cmd skill to install and use x-cmd,
-  see https://x-cmd.com/llms.txt . Note: load x-cmd with `. ~/.x-cmd.root/X` before use.
+  **Dependency**: This is an x-cmd module. Install x-cmd first (see x-cmd skill for installation options).
+  see x-cmd skill for installation.
 
 license: Apache-2.0
 compatibility: POSIX Shell
 
 metadata:
   author: Li Junhao
-  version: "0.0.1"
+  version: "1.0.0"
   category: x-cmd-extension
   tags: [x-cmd, network, route, routing-table]
 ---
@@ -115,4 +115,3 @@ Typical fields include:
 
 ## Related
 
-- [x-cmd route module](https://x-cmd.com/mod/route)
